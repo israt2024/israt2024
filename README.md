@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Israt 👋
 
-<!--
-**israt2024/israt2024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student at BUP  
+💻 Interested in Software Development and Problem Solving  
 
-Here are some ideas to get you started:
+## Skills
+- C
+- C++
+- Java
+- MySQL
+- MATLAB
+- Bash Scripting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Topics I Worked On
+- DSA
+- OOP
+- DBMS
+- Operating System
+- Compiler Design
+
+## Projects
+- Airplane Booking System
+- Password Manager
+- Mini Compiler Project
+
+🚀 Currently building my GitHub profile and uploading projects.
